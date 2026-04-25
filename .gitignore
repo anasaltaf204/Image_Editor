@@ -1,0 +1,100 @@
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# ── Virtual Environments ─────────────────────────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ── Jupyter / Colab ──────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+*.ipynb_checkpoints
+
+# ── AI Model Weights & Cache ──────────────────────────────────────────────────
+# These are large files auto-downloaded at runtime — never commit them
+models/
+*.onnx
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.pkl
+huggingface/
+hf_cache/
+.cache/
+
+# ── Generated Output Images ───────────────────────────────────────────────────
+outputs/
+results/
+generated/
+*.png
+*.jpg
+*.jpeg
+*.webp
+!assets/*.png
+!assets/*.jpg
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+streamlit.log
+logs/
+
+# ── OS Files ─────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── IDE / Editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# ── Secrets & Keys ───────────────────────────────────────────────────────────
+# NEVER commit tokens or API keys
+.env
+.env.local
+.env.*.local
+secrets.json
+config.json
+ngrok.yml
+*.token
+
+# ── Temporary / Runtime Files ────────────────────────────────────────────────
+# These are written at runtime by the notebook into /content/ on Colab
+# They don't belong in the repo
+ai_functions.py
+app.py
+tmp/
+temp/

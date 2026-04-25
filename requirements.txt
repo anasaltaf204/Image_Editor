@@ -1,0 +1,43 @@
+# AI Studio Pro — Python Dependencies
+#
+# NOTE: This file is for REFERENCE only.
+# Do NOT pip install from this file directly in Colab.
+# Dependencies are installed automatically by Cell 1 of the notebook
+# with the correct index URLs and flags for the Colab GPU environment.
+#
+# If running locally (not recommended — needs CUDA GPU + 16GB+ VRAM):
+#   pip install -r requirements.txt
+#
+# Local install will NOT include the PyTorch CUDA index URL.
+# For local GPU installs visit: https://pytorch.org/get-started/locally/
+
+# ── Core ML ──────────────────────────────────────────────────────────────────
+torch>=2.1.0
+torchvision>=0.16.0
+
+# ── Diffusion Models ─────────────────────────────────────────────────────────
+diffusers>=0.27.0
+transformers>=4.40.0
+accelerate>=0.30.0
+safetensors>=0.4.3
+huggingface_hub>=0.23.0
+scipy>=1.11.0
+invisible-watermark
+
+# ── Image Processing ─────────────────────────────────────────────────────────
+Pillow>=10.2.0
+opencv-python-headless
+numpy
+
+# ── Background Removal ────────────────────────────────────────────────────────
+rembg[gpu]
+
+# ── ONNX Runtime (Real-ESRGAN + rembg GPU acceleration) ──────────────────────
+onnxruntime-gpu
+onnx
+
+# ── Web UI ────────────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── Tunnel ───────────────────────────────────────────────────────────────────
+pyngrok>=7.0.0

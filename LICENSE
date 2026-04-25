@@ -1,0 +1,40 @@
+MIT License
+
+Copyright (c) 2025 AI Studio Pro Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+NOTE: This license applies to the project code only.
+The AI models used by this project carry their own separate licenses:
+
+- Stable Diffusion 1.5 & Inpainting: CreativeML OpenRAIL-M
+  https://huggingface.co/spaces/CompVis/stable-diffusion-license
+
+- InstructPix2Pix: MIT License
+  https://github.com/timothybrooks/instruct-pix2pix
+
+- Real-ESRGAN ONNX: BSD 3-Clause License
+  https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE
+
+- rembg / U2Net: MIT License
+  https://github.com/danielgatis/rembg/blob/main/LICENSE.txt
+
+Please review each model license before commercial use.
